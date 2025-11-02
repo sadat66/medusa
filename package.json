@@ -1,0 +1,24 @@
+{
+  "name": "medusa-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Monorepo for Medusa backend and frontend",
+  "workspaces": [
+    "my-medusa-store-backend",
+    "my-medusa-store-frontend"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace=my-medusa-store-backend",
+    "dev:frontend": "npm run dev --workspace=my-medusa-store-frontend",
+    "dev": "npm run dev:backend & npm run dev:frontend",
+    "build:backend": "npm run build --workspace=my-medusa-store-backend",
+    "build:frontend": "npm run build --workspace=my-medusa-store-frontend",
+    "build": "npm run build:backend && npm run build:frontend",
+    "start:backend": "npm run start --workspace=my-medusa-store-backend",
+    "start:frontend": "npm run start --workspace=my-medusa-store-frontend"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
+
