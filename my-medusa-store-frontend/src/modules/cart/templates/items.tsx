@@ -13,24 +13,25 @@ const ItemsTemplate = ({ cart }: ItemsTemplateProps) => {
   const items = cart?.items
   return (
     <div>
-      <div className="pb-3 flex items-center">
-        <Heading className="text-[2rem] leading-[2.75rem]">Cart</Heading>
+      <div className="pb-6 flex items-center gap-3">
+        <span className="text-3xl">🛒</span>
+        <Heading className="text-[2rem] leading-[2.75rem] text-amber-900 font-bold">Cart</Heading>
       </div>
       <Table>
-        <Table.Header className="border-t-0">
-          <Table.Row className="text-ui-fg-subtle txt-medium-plus">
-            <Table.HeaderCell className="!pl-0">Item</Table.HeaderCell>
+        <Table.Header className="border-t border-amber-200/30">
+          <Table.Row className="text-amber-700 txt-medium-plus bg-amber-50/50">
+            <Table.HeaderCell className="!pl-0 font-semibold">Item</Table.HeaderCell>
             <Table.HeaderCell></Table.HeaderCell>
-            <Table.HeaderCell>Quantity</Table.HeaderCell>
-            <Table.HeaderCell className="hidden small:table-cell">
+            <Table.HeaderCell className="font-semibold">Quantity</Table.HeaderCell>
+            <Table.HeaderCell className="hidden small:table-cell font-semibold">
               Price
             </Table.HeaderCell>
-            <Table.HeaderCell className="!pr-0 text-right">
+            <Table.HeaderCell className="!pr-0 text-right font-semibold">
               Total
             </Table.HeaderCell>
           </Table.Row>
         </Table.Header>
-        <Table.Body>
+        <Table.Body className="bg-white">
           {items
             ? items
                 .sort((a, b) => {

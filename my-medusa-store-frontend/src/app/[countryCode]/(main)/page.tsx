@@ -6,9 +6,9 @@ import { listCollections } from "@lib/data/collections"
 import { getRegion } from "@lib/data/regions"
 
 export const metadata: Metadata = {
-  title: "Medusa Next.js Starter Template",
+  title: "Honey & Harvest - Premium Natural Food Products",
   description:
-    "A performant frontend ecommerce starter template with Next.js 15 and Medusa.",
+    "Discover premium honey, nuts, oils, pickles and more natural food products. Quality ingredients for your healthy lifestyle.",
 }
 
 export default async function Home(props: {
@@ -31,9 +31,9 @@ export default async function Home(props: {
   return (
     <>
       <Hero />
-      <div className="py-12">
-        <ul className="flex flex-col gap-x-6">
-          <FeaturedProducts collections={collections} region={region} />
+      <div className="py-16 content-container">
+        <ul className="flex flex-col gap-y-12">
+          <FeaturedProducts collections={collections} region={region} countryCode={countryCode} />
         </ul>
       </div>
     </>

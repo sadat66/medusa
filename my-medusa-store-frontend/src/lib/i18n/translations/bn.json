@@ -1,0 +1,119 @@
+{
+  "common": {
+    "shop": "দোকান",
+    "cart": "কার্ট",
+    "account": "অ্যাকাউন্ট",
+    "menu": "মেনু",
+    "home": "হোম",
+    "store": "স্টোর",
+    "collections": "কালেকশন",
+    "about": "সম্পর্কে",
+    "contact": "যোগাযোগ",
+    "shipping": "শিপিং তথ্য",
+    "faq": "প্রশ্নোত্তর",
+    "continue": "অবিরত",
+    "back": "পিছনে",
+    "edit": "সম্পাদনা",
+    "remove": "সরান",
+    "close": "বন্ধ",
+    "save": "সংরক্ষণ",
+    "cancel": "বাতিল",
+    "submit": "জমা দিন",
+    "loading": "লোড হচ্ছে...",
+    "more": "আরও"
+  },
+  "hero": {
+    "title": "খাঁটি মধু এবং প্রাকৃতিক ফসল",
+    "subtitle": "প্রকৃতির সেরা থেকে প্রিমিয়াম মধু, বাদাম, তেল, আচার এবং আরও অনেক কিছু আবিষ্কার করুন",
+    "shopNow": "এখনই কিনুন",
+    "exploreCollections": "কালেকশন অন্বেষণ করুন",
+    "badge": "প্রিমিয়াম কোয়ালিটি • ১০০% প্রাকৃতিক",
+    "freeShipping": "ফ্রি শিপিং",
+    "organic": "১০০% জৈব",
+    "premiumQuality": "প্রিমিয়াম কোয়ালিটি"
+  },
+  "cart": {
+    "title": "কার্ট",
+    "empty": "আপনার কার্ট খালি",
+    "emptyDescription": "আপনার কার্টে কিছু নেই। আসুন এটা পরিবর্তন করি, নীচের লিঙ্কটি ব্যবহার করে আমাদের পণ্য ব্রাউজ করা শুরু করুন।",
+    "exploreProducts": "পণ্য অন্বেষণ করুন",
+    "summary": "সারসংক্ষেপ",
+    "subtotal": "উপ-মোট",
+    "subtotalNote": "(কর ব্যতীত)",
+    "goToCheckout": "চেকআউটে যান",
+    "quantity": "পরিমাণ",
+    "item": "আইটেম",
+    "price": "মূল্য",
+    "total": "মোট",
+    "remove": "সরান",
+    "continueToDelivery": "ডেলিভারিতে যান"
+  },
+  "checkout": {
+    "title": "চেকআউট",
+    "shippingAddress": "শিপিং ঠিকানা",
+    "billingAddress": "বিলিং ঠিকানা",
+    "billingSameAsShipping": "বিলিং ঠিকানা শিপিং ঠিকানার মতো",
+    "backToCart": "শপিং কার্টে ফিরে যান",
+    "inYourCart": "আপনার কার্টে",
+    "contact": "যোগাযোগ",
+    "email": "ইমেইল",
+    "phone": "ফোন",
+    "firstName": "নাম",
+    "lastName": "পদবী",
+    "address": "ঠিকানা",
+    "company": "কোম্পানি",
+    "postalCode": "পোস্টাল কোড",
+    "city": "শহর",
+    "country": "দেশ",
+    "stateProvince": "রাজ্য / প্রদেশ"
+  },
+  "footer": {
+    "description": "প্রিমিয়াম মধু, প্রাকৃতিক পণ্য এবং জৈব ভালোর জন্য আপনার বিশ্বস্ত উৎস। প্রকৃতি থেকে আপনার টেবিলে খাঁটি গুণমান।",
+    "categories": "ক্যাটাগরি",
+    "collections": "কালেকশন",
+    "about": "সম্পর্কে",
+    "ourStory": "আমাদের গল্প",
+    "contactUs": "যোগাযোগ করুন",
+    "shippingInfo": "শিপিং তথ্য",
+    "copyright": "প্রকৃতিতে 🍯 দিয়ে তৈরি।"
+  },
+  "account": {
+    "overview": "ওভারভিউ",
+    "profile": "প্রোফাইল",
+    "addresses": "ঠিকানা",
+    "orders": "অর্ডার",
+    "recentOrders": "সাম্প্রতিক অর্ডার",
+    "noOrders": "কোনও সাম্প্রতিক অর্ডার নেই",
+    "welcome": "হ্যালো",
+    "signedInAs": "এতে সাইন ইন করা হয়েছে:",
+    "completed": "সম্পন্ন",
+    "saved": "সংরক্ষিত",
+    "seeDetails": "বিস্তারিত দেখুন",
+    "orderDetails": "অর্ডার বিবরণ",
+    "backToOverview": "ওভারভিউতে ফিরে যান",
+    "logout": "লগআউট",
+    "accountTitle": "অ্যাকাউন্ট",
+    "name": "নাম",
+    "gotQuestions": "প্রশ্ন আছে?",
+    "customerServiceText": "আমাদের গ্রাহক সেবা পৃষ্ঠায় আপনি প্রায়শই জিজ্ঞাসিত প্রশ্ন এবং উত্তর খুঁজে পেতে পারেন।",
+    "customerService": "গ্রাহক সেবা",
+    "goToOrder": "অর্ডারে যান"
+  },
+  "order": {
+    "details": "অর্ডার বিবরণ",
+    "datePlaced": "তারিখ স্থাপিত",
+    "orderNumber": "অর্ডার নম্বর",
+    "totalAmount": "মোট পরিমাণ",
+    "items": "আইটেম",
+    "item": "আইটেম"
+  },
+  "products": {
+    "_comment": "পণ্যের অনুবাদগুলি পণ্যের হ্যান্ডেল দ্বারা চাবিকাঠি করা হয়। উদাহরণ: 'products.your-product-handle.title': 'পণ্যের শিরোনাম'",
+    "_example": {
+      "example-product-handle": {
+        "title": "উদাহরণ পণ্যের শিরোনাম",
+        "description": "উদাহরণ পণ্যের বিবরণ"
+      }
+    }
+  }
+}

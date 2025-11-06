@@ -28,18 +28,21 @@ const Summary = ({ cart }: SummaryProps) => {
   const step = getCheckoutStep(cart)
 
   return (
-    <div className="flex flex-col gap-y-4">
-      <Heading level="h2" className="text-[2rem] leading-[2.75rem]">
+    <div className="flex flex-col gap-y-6">
+      <Heading level="h2" className="text-[2rem] leading-[2.75rem] text-amber-900 font-bold flex items-center gap-2">
+        <span className="text-2xl">📋</span>
         Summary
       </Heading>
       <DiscountCode cart={cart} />
-      <Divider />
+      <Divider className="border-amber-200/30" />
       <CartTotals totals={cart} />
       <LocalizedClientLink
         href={"/checkout?step=" + step}
         data-testid="checkout-button"
       >
-        <Button className="w-full h-10">Go to checkout</Button>
+        <Button className="w-full h-12 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-white border-0 shadow-lg hover:shadow-xl transition-all duration-300 font-semibold text-base">
+          Go to checkout
+        </Button>
       </LocalizedClientLink>
     </div>
   )

@@ -2,6 +2,66 @@
 @import "tailwindcss/components";
 @import "tailwindcss/utilities";
 
+@layer base {
+  :root {
+    --background: 42 100% 98%;
+    --foreground: 25 15% 25%;
+    --card: 42 80% 97%;
+    --card-foreground: 25 15% 25%;
+    --popover: 42 100% 99%;
+    --popover-foreground: 25 15% 25%;
+    --primary: 38 92% 50%;
+    --primary-foreground: 42 100% 98%;
+    --secondary: 42 60% 92%;
+    --secondary-foreground: 25 25% 20%;
+    --muted: 42 40% 94%;
+    --muted-foreground: 25 15% 45%;
+    --accent: 38 85% 55%;
+    --accent-foreground: 42 100% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 42 100% 98%;
+    --border: 42 30% 88%;
+    --input: 42 30% 88%;
+    --ring: 38 92% 50%;
+    --radius: 0.75rem;
+  }
+}
+
+/* Liquid Glass Effects */
+@layer utilities {
+  .glass {
+    background: rgba(255, 251, 240, 0.7);
+    backdrop-filter: blur(12px) saturate(180%);
+    -webkit-backdrop-filter: blur(12px) saturate(180%);
+    border: 1px solid rgba(255, 251, 240, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(251, 211, 141, 0.1);
+  }
+
+  .glass-strong {
+    background: rgba(255, 251, 240, 0.85);
+    backdrop-filter: blur(16px) saturate(180%);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+    border: 1px solid rgba(255, 251, 240, 0.4);
+    box-shadow: 0 8px 32px 0 rgba(251, 211, 141, 0.15);
+  }
+
+  .glass-subtle {
+    background: rgba(255, 251, 240, 0.5);
+    backdrop-filter: blur(8px) saturate(180%);
+    -webkit-backdrop-filter: blur(8px) saturate(180%);
+    border: 1px solid rgba(255, 251, 240, 0.2);
+  }
+
+  .glass-card {
+    background: rgba(255, 251, 240, 0.75);
+    backdrop-filter: blur(14px) saturate(180%);
+    -webkit-backdrop-filter: blur(14px) saturate(180%);
+    border: 1px solid rgba(251, 211, 141, 0.2);
+    box-shadow: 0 4px 16px 0 rgba(251, 211, 141, 0.1),
+                0 8px 32px 0 rgba(245, 158, 11, 0.05);
+  }
+}
+
 @layer utilities {
   /* Chrome, Safari and Opera */
   .no-scrollbar::-webkit-scrollbar {
@@ -50,6 +110,12 @@
 }
 
 @layer components {
+  body {
+    @apply bg-gradient-to-br from-cream-50 via-honey-50 to-amber-50;
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+
   .content-container {
     @apply max-w-[1440px] w-full mx-auto px-6;
   }

@@ -29,10 +29,10 @@ const DeleteButton = ({
       )}
     >
       <button
-        className="flex gap-x-1 text-ui-fg-subtle hover:text-ui-fg-base cursor-pointer"
+        className="flex gap-x-1 text-amber-700 hover:text-amber-900 cursor-pointer transition-colors duration-200 p-1 rounded hover:bg-amber-50"
         onClick={() => handleDelete(id)}
       >
-        {isDeleting ? <Spinner className="animate-spin" /> : <Trash />}
+        {isDeleting ? <Spinner className="animate-spin text-amber-600" /> : <Trash className="w-4 h-4" />}
         <span>{children}</span>
       </button>
     </div>

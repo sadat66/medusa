@@ -45,11 +45,11 @@ const Item = ({ item, type = "full", currencyCode }: ItemProps) => {
   const maxQuantity = item.variant?.manage_inventory ? 10 : maxQtyFromInventory
 
   return (
-    <Table.Row className="w-full" data-testid="product-row">
+    <Table.Row className="w-full border-b border-amber-100/50 hover:bg-amber-50/30 transition-colors duration-200" data-testid="product-row">
       <Table.Cell className="!pl-0 p-4 w-24">
         <LocalizedClientLink
           href={`/products/${item.product_handle}`}
-          className={clx("flex", {
+          className={clx("flex rounded-lg overflow-hidden border border-amber-100/50 hover:border-amber-200 transition-colors", {
             "w-16": type === "preview",
             "small:w-24 w-12": type === "full",
           })}
@@ -64,7 +64,7 @@ const Item = ({ item, type = "full", currencyCode }: ItemProps) => {
 
       <Table.Cell className="text-left">
         <Text
-          className="txt-medium-plus text-ui-fg-base"
+          className="txt-medium-plus text-amber-900 font-medium"
           data-testid="product-title"
         >
           {item.product_title}
@@ -74,12 +74,16 @@ const Item = ({ item, type = "full", currencyCode }: ItemProps) => {
 
       {type === "full" && (
         <Table.Cell>
-          <div className="flex gap-2 items-center w-28">
-            <DeleteButton id={item.id} data-testid="product-delete-button" />
+          <div className="flex gap-3 items-center w-32">
+            <DeleteButton 
+              id={item.id} 
+              data-testid="product-delete-button"
+              className="text-amber-700 hover:text-amber-900"
+            />
             <CartItemSelect
               value={item.quantity}
               onChange={(value) => changeQuantity(parseInt(value.target.value))}
-              className="w-14 h-10 p-4"
+              className="w-16 h-10 border-amber-200 hover:border-amber-300 focus:border-amber-400"
               data-testid="product-select-button"
             >
               {/* TODO: Update this with the v2 way of managing inventory */}
@@ -98,7 +102,7 @@ const Item = ({ item, type = "full", currencyCode }: ItemProps) => {
                 1
               </option>
             </CartItemSelect>
-            {updating && <Spinner />}
+            {updating && <Spinner className="text-amber-600" />}
           </div>
           <ErrorMessage error={error} data-testid="product-error-message" />
         </Table.Cell>
@@ -122,7 +126,7 @@ const Item = ({ item, type = "full", currencyCode }: ItemProps) => {
         >
           {type === "preview" && (
             <span className="flex gap-x-1 ">
-              <Text className="text-ui-fg-muted">{item.quantity}x </Text>
+              <Text className="text-amber-600">{item.quantity}x </Text>
               <LineItemUnitPrice
                 item={item}
                 style="tight"

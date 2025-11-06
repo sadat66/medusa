@@ -2,6 +2,7 @@ import { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { listProducts } from "@lib/data/products"
 import { getRegion, listRegions } from "@lib/data/regions"
+import { getTranslatedProduct } from "@lib/util/get-translated-product"
 import ProductTemplate from "@modules/products/templates"
 
 type Props = {
@@ -68,12 +69,15 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     notFound()
   }
 
+  // Get translated product title for metadata
+  const translatedProduct = getTranslatedProduct(product, params.countryCode)
+
   return {
-    title: `${product.title} | Medusa Store`,
-    description: `${product.title}`,
+    title: `${translatedProduct.title} | Medusa Store`,
+    description: `${translatedProduct.title}`,
     openGraph: {
-      title: `${product.title} | Medusa Store`,
-      description: `${product.title}`,
+      title: `${translatedProduct.title} | Medusa Store`,
+      description: `${translatedProduct.title}`,
       images: product.thumbnail ? [product.thumbnail] : [],
     },
   }

@@ -1,0 +1,119 @@
+{
+  "common": {
+    "shop": "Shop",
+    "cart": "Cart",
+    "account": "Account",
+    "menu": "Menu",
+    "home": "Home",
+    "store": "Store",
+    "collections": "Collections",
+    "about": "About",
+    "contact": "Contact",
+    "shipping": "Shipping Info",
+    "faq": "FAQ",
+    "continue": "Continue",
+    "back": "Back",
+    "edit": "Edit",
+    "remove": "Remove",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "more": "more"
+  },
+  "hero": {
+    "title": "Pure Honey & Natural Harvest",
+    "subtitle": "Discover premium honey, nuts, oils, pickles and more from nature's finest",
+    "shopNow": "Shop Now",
+    "exploreCollections": "Explore Collections",
+    "badge": "Premium Quality • 100% Natural",
+    "freeShipping": "Free Shipping",
+    "organic": "100% Organic",
+    "premiumQuality": "Premium Quality"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your Cart is Empty",
+    "emptyDescription": "You don't have anything in your cart. Let's change that, use the link below to start browsing our products.",
+    "exploreProducts": "Explore products",
+    "summary": "Summary",
+    "subtotal": "Subtotal",
+    "subtotalNote": "(excl. taxes)",
+    "goToCheckout": "Go to checkout",
+    "quantity": "Quantity",
+    "item": "Item",
+    "price": "Price",
+    "total": "Total",
+    "remove": "Remove",
+    "continueToDelivery": "Continue to delivery"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "shippingAddress": "Shipping Address",
+    "billingAddress": "Billing Address",
+    "billingSameAsShipping": "Billing address same as shipping address",
+    "backToCart": "Back to shopping cart",
+    "inYourCart": "In your Cart",
+    "contact": "Contact",
+    "email": "Email",
+    "phone": "Phone",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "address": "Address",
+    "company": "Company",
+    "postalCode": "Postal code",
+    "city": "City",
+    "country": "Country",
+    "stateProvince": "State / Province"
+  },
+  "footer": {
+    "description": "Your trusted source for premium honey, natural products, and organic goodness. Pure quality from nature to your table.",
+    "categories": "Categories",
+    "collections": "Collections",
+    "about": "About",
+    "ourStory": "Our Story",
+    "contactUs": "Contact Us",
+    "shippingInfo": "Shipping Info",
+    "copyright": "Made with 🍯 in nature."
+  },
+  "account": {
+    "overview": "Overview",
+    "profile": "Profile",
+    "addresses": "Addresses",
+    "orders": "Orders",
+    "recentOrders": "Recent orders",
+    "noOrders": "No recent orders",
+    "welcome": "Hello",
+    "signedInAs": "Signed in as:",
+    "completed": "Completed",
+    "saved": "Saved",
+    "seeDetails": "See details",
+    "orderDetails": "Order details",
+    "backToOverview": "Back to overview",
+    "logout": "Log out",
+    "accountTitle": "Account",
+    "name": "Name",
+    "gotQuestions": "Got questions?",
+    "customerServiceText": "You can find frequently asked questions and answers on our customer service page.",
+    "customerService": "Customer Service",
+    "goToOrder": "Go to order"
+  },
+  "order": {
+    "details": "Order details",
+    "datePlaced": "Date placed",
+    "orderNumber": "Order number",
+    "totalAmount": "Total amount",
+    "items": "items",
+    "item": "item"
+  },
+  "products": {
+    "_comment": "Product translations are keyed by product handle. Example: 'products.your-product-handle.title': 'Product Title'",
+    "_example": {
+      "example-product-handle": {
+        "title": "Example Product Title",
+        "description": "Example product description"
+      }
+    }
+  }
+}
